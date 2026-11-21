@@ -7,6 +7,7 @@ import { categories } from '@/data/products';
 const quickLinks = [
   { name: 'דף הבית', href: '/' },
   { name: 'מוצרים', href: '/products' },
+  { name: 'מחשבון כמויות', href: '/calculator' },
   { name: 'קביעת פגישת ייעוץ', href: '/booking' },
   { name: 'סטטוס פגישה', href: '/booking-status' },
   { name: 'אודות', href: '/about' },

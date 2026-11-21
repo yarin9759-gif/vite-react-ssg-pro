@@ -61,6 +61,25 @@
       "breadcrumb": true
     }
   },
+  "/calculator": {
+    "title": "מחשבון כמויות לצבע, איטום ובלוקים – בונים מקיר לקיר",
+    "description": "מחשבון חינמי: כמה צבע לקירות, איטום לגג, דבק קרמיקה ובלוקים צריך לפי השטח במ״ר. מקבלים כמות ומחיר משוער ומוסיפים ישר לסל.",
+    "keywords": "מחשבון צבע,כמה צבע צריך,מחשבון איטום גג,מחשבון בלוקים,מחשבון דבק קרמיקה,חישוב כמויות",
+    "canonical": "https://bonim-mikir-lekir.pages.dev/calculator",
+    "ogType": "website",
+    "ogImage": "/images/og/og-home.webp",
+    "ogImageAlt": "מחשבון כמויות – בונים מקיר לקיר",
+    "ogImageWidth": 1200,
+    "ogImageHeight": 630,
+    "twitterCard": "summary_large_image",
+    "sitemap": {
+      "changefreq": "monthly",
+      "priority": 0.8
+    },
+    "schema": {
+      "breadcrumb": true
+    }
+  },
   "/cart": {
     "title": "סל קניות – בונים מקיר לקיר",
     "description": "סל הקניות שלך. שליחת הזמנה מהירה בוואטסאפ.",

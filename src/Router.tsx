@@ -5,6 +5,7 @@ import Layout from './Layout'
 import Home from './pages/home'
 
 const Products = lazy(() => import('./pages/products'))
+const Calculator = lazy(() => import('./pages/calculator'))
 const Cart = lazy(() => import('./pages/cart'))
 const About = lazy(() => import('./pages/about'))
 const Contact = lazy(() => import('./pages/contact'))
@@ -20,6 +21,7 @@ function Router() {
           <Route path="/" element={<Layout />}>
             <Route index element={<Home />} />
             <Route path="products" element={<Products />} />
+            <Route path="calculator" element={<Calculator />} />
             <Route path="cart" element={<Cart />} />
             <Route path="about" element={<About />} />
             <Route path="contact" element={<Contact />} />

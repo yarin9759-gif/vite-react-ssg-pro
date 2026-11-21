@@ -7,6 +7,7 @@ import { useCart } from '@/cart';
 const navLinks = [
   { name: 'דף הבית', href: '/' },
   { name: 'מוצרים', href: '/products' },
+  { name: 'מחשבון כמויות', href: '/calculator' },
   { name: 'אודות', href: '/about' },
   { name: 'צור קשר', href: '/contact' },
 ];
