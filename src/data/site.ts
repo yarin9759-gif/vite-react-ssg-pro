@@ -6,7 +6,7 @@ export const site = {
   phone: '054-945-7447',
   // International format without "+" or leading zero, used for wa.me links
   whatsapp: '972549457447',
-  email: 'yarin9759@gmail.com',
+  email: 'contact@yarinsh.com',
   // PayPal account (email) that receives payments
   paypal: 'yarin9759@gmail.com',
   // Temporarily off: hides the PayPal button (cart) and card (contact). Set to true to bring them back.
